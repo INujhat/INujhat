@@ -21,7 +21,7 @@ Computer Science senior at Illinois Institute of Technology, exploring intellige
 | :-- | :-- | :-- |
 | [Avenry](https://github.com/INujhat/Avenry-Earth-Intelligence) | Satellite imagery, earth intelligence and AI evaluation | In development |
 | PriorityOS | React, TypeScript, FastAPI, PostgreSQL | In development |
-| Generative AI Disaster Management | OpenAI API, MongoDB, geolocation | Award-winning team prototype |
+| AidTech Innovators | OpenAI API, MongoDB, geolocation | Award-winning team prototype |
 | HallwAE | Unity, C#, Meta Quest 3 | Research prototype |
 | Property Database System | Python, SQL, Docker | Built |
 
