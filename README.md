@@ -1,82 +1,51 @@
 <div align="center">
 
-<img src="./assets/engineering-banner.svg" width="100%" alt="Nujhat Alam Mredula — Engineering Lab"/>
+<img src="./assets/engineering-banner.svg" width="100%" alt="Nujhat Alam Mredula — AI, backend engineering and software systems"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=18&amp;pause=1400&amp;color=D8B4EF&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=AI+Engineering+%2F+Computer+Vision;React+%2F+Full-Stack+Software+Systems;Geospatial+Intelligence+%2F+Applied+ML;Exploring+Cloud+%2B+Physical+Computing" alt="Engineering interests"/>
-
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-E9B2CD?style=for-the-badge&logo=github&logoColor=251A39)](https://inujhat.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-B9A6F4?style=for-the-badge&logo=linkedin&logoColor=251A39)](https://www.linkedin.com/in/nujhatmredula/)
-[![Email](https://img.shields.io/badge/EMAIL-DED5F1?style=for-the-badge&logo=gmail&logoColor=251A39)](mailto:alamnujhat9@gmail.com)
+[Portfolio ↗](https://inujhat.github.io/) &nbsp; · &nbsp; [LinkedIn ↗](https://www.linkedin.com/in/nujhatmredula/) &nbsp; · &nbsp; [Email ↗](mailto:alamnujhat9@gmail.com)
 
 </div>
 
-## 01 / Engineering profile
+### About
 
-Computer Science senior at Illinois Institute of Technology, building intelligent software and exploring how computation interacts with the physical world. My work spans applied machine learning, computer vision, geospatial intelligence, full-stack engineering and spatial computing.
+Hey, I’m Nujhat. I’m currently a Computer Science senior at Illinois Tech. I enjoy figuring out how things work and building something with what I learn.
 
-```typescript
-const engineeringFocus = {
-  building: ["Avenry Earth Intelligence", "PriorityOS"],
-  interests: ["Applied ML", "Computer Vision", "Software Systems"],
-  learning: ["AWS", "Cloud Architecture", "MLOps", "Electronics"],
-  education: "B.S. Computer Science · Expected May 2027"
-};
-```
+My interests lie in AI, backend engineering and software systems. Lately, I’ve also been exploring cloud infrastructure, computer hardware, processors, microcontrollers and the possibilities that emerge when software meets electronics.
 
-## 02 / Selected projects
+Outside tech, I enjoy *The Big Bang Theory*, *Stranger Things* and Jane Austen novels.
 
-| Project | Technical focus | Status |
-| :-- | :-- | :-- |
-| **[Avenry Earth Intelligence](https://github.com/INujhat/Avenry-Earth-Intelligence)** · [Live platform](https://avenry-earth-intelligence.vercel.app/) | Sentinel-1 SAR, PyTorch U-Net, ONNX, React, FastAPI, MapLibre | Active development |
-| **PriorityOS** | React, TypeScript, FastAPI, PostgreSQL, API testing | Active development |
-| **AidTech Innovators — Grainger project** | Generative AI, MongoDB, geolocation, disaster information | Top-five finalist & Audience Choice Award |
-| **HallwAE** | Unity, C#, Meta Quest 3, spatial interaction | Research prototype |
-| **Property Database System** | Python, relational SQL, Docker | Built |
+### Projects
 
-Avenry's public research interface is deployed; production satellite model inference and independently validated benchmarks remain under development.
+**01 / [Avenry — AI & Geospatial Intelligence](https://github.com/INujhat/Avenry-Earth-Intelligence)**  
+An independent research platform exploring satellite imagery, surface-water segmentation and evidence-based AI evaluation. Built with PyTorch, U-Net, ONNX, React, TypeScript and FastAPI. Public research features are deployed; production satellite inference and broader validation remain in development.  
+[Live platform ↗](https://avenry-earth-intelligence.vercel.app/) · [Technical case study ↗](https://inujhat.github.io/#avenry)
 
-## 03 / Recognition
+**02 / PriorityOS**  
+A full-stack productivity platform with task-management workflows, REST endpoints, API tests and a PostgreSQL schema designed for per-user data access. In development.
 
-> **2024 Grainger Computing Innovation Prize**  
-> Top-Five Finalist · Audience Choice Award  
-> Generative AI Disaster Management System
+**03 / AidTech Innovators — Grainger project**  
+Generative AI disaster management prototype combining Python, OpenAI API, MongoDB and geographic information. **2024 Grainger Computing Innovation Prize — Top-Five Finalist & Audience Choice Award.**
 
-## 04 / Technical toolkit
+**04 / Real Estate Property Database**  
+A Python and SQL application for managing searchable property and customer records, with a Docker-based development environment.
 
-<div align="center">
+### Technologies I’ve been working with
 
-**Languages**
+`Python` · `React.js` · `TypeScript` · `Java` · `PostgreSQL`
 
-<img src="https://skillicons.dev/icons?i=python,java,cpp,cs,ts,js&theme=dark" alt="Python, Java, C++, C#, TypeScript, JavaScript"/>
-
-**AI, web & data engineering**
-
-<img src="https://skillicons.dev/icons?i=pytorch,react,fastapi,postgres,mongodb,supabase&theme=dark" alt="PyTorch, React, FastAPI, PostgreSQL, MongoDB, Supabase"/>
-
-**Infrastructure & physical computing**
-
-<img src="https://skillicons.dev/icons?i=git,githubactions,docker,linux,unity,raspberrypi&theme=dark" alt="Git, GitHub Actions, Docker, Linux, Unity, Raspberry Pi"/>
-
-</div>
-
-| Domain | Additional tools & concepts |
+| Area | Tools |
 | :-- | :-- |
-| Machine learning | U-Net, ONNX Runtime, NumPy, RAG, model evaluation |
-| Geospatial | Rasterio, MapLibre GL, GeoTIFF, NASA ASF API |
-| Software systems | SQL, REST APIs, pytest, IndexedDB, Vite |
-| Deployment | GitHub Pages, Vercel, CI/CD |
-| Currently learning | AWS cloud foundations, cloud-native architecture, scalable model inference |
-
-## 05 / Beyond software
-
-IBM Z enterprise computing, robotics and programming instruction, Raspberry Pi prototyping, digital fabrication and immersive interaction. My next frontier is connecting software systems with electronics and embedded hardware.
+| AI & applied ML | PyTorch, U-Net, ONNX Runtime, NumPy, RAG |
+| Backend & data | FastAPI, REST APIs, SQL, MongoDB, Supabase |
+| Engineering & deployment | Git, GitHub Actions, Docker, Linux, pytest, Vercel |
+| Currently exploring | AWS, cloud infrastructure, MLOps, hardware–software integration |
 
 ---
 
 <div align="center">
 
-**Research. Build. Iterate.**
+*“What I cannot create, I do not understand.”* — Richard Feynman
 
-[Explore my engineering portfolio →](https://inujhat.github.io/)
+Chicago, IL · Open to opportunities in Chicago and Germany, including hybrid roles.
 
 </div>
