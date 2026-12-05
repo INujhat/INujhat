@@ -1,10 +1,6 @@
 <div align="center">
 
-<h1>Nujhat Alam Mredula</h1>
-
-<p><sub>AI &nbsp; / &nbsp; BACKEND ENGINEERING &nbsp; / &nbsp; SOFTWARE SYSTEMS</sub></p>
-
-<p>Exploring the space between software, cloud infrastructure and hardware.</p>
+<img src="./assets/pastel-engineering-v1.svg" width="100%" alt="Nujhat Alam Mredula — AI, backend engineering, software systems and hardware exploration"/>
 
 <p><a href="https://inujhat.github.io/">Portfolio ↗</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/nujhatmredula/">LinkedIn ↗</a> &nbsp;·&nbsp; <a href="mailto:alamnujhat9@gmail.com">Email ↗</a></p>
 
@@ -39,7 +35,11 @@ A Python and SQL application for managing searchable property and customer recor
 
 ## Technologies I’ve been working with
 
-`Python` · `React.js` · `TypeScript` · `Java` · `PostgreSQL`
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-F1E4EE?style=flat-square&logo=python&logoColor=674C65) ![React](https://img.shields.io/badge/React.js-E8E4F5?style=flat-square&logo=react&logoColor=665484) ![TypeScript](https://img.shields.io/badge/TypeScript-E6EAF5?style=flat-square&logo=typescript&logoColor=526286) ![Java](https://img.shields.io/badge/Java-F7E7DF?style=flat-square&logo=openjdk&logoColor=805C4B) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-E8E4F5?style=flat-square&logo=postgresql&logoColor=665484)
+
+</div>
 
 | Area | Tools |
 | :-- | :-- |
